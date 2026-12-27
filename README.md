@@ -7,10 +7,8 @@
 ## データ・スクリプト
 
 - **CSV / JSON**：[manga_onomatopoeia_master.csv](data/processed/manga_onomatopoeia_master.csv) ／ [manga_onomatopoeia_master.json](data/processed/manga_onomatopoeia_master.json)
-- **RDF/Turtle**：[ローカルファイル](docs/rdf/manga_expression.ttl) ／ [公開予定URI](https://calalagui.github.io/manga-onomatopoeia-lod/rdf/manga_expression.ttl) ／ [観測レコード例](https://calalagui.github.io/manga-onomatopoeia-lod/rdf/manga_expression.ttl#obs-2764851682899745)
+- **RDF/Turtle**：[ローカルファイル](docs/rdf/manga_expression.ttl) ／ [公開URI](https://calalagui.github.io/manga-onomatopoeia-lod/rdf/manga_expression.ttl) ／ [観測レコード例](https://calalagui.github.io/manga-onomatopoeia-lod/rdf/manga_expression.ttl#obs-2764851682899745)
 - **スクリプト**：[RDF生成 (`scripts/export_rdf.py`)](scripts/export_rdf.py) ／ [SPARQL集計例 (`scripts/query_rdf.py`)](scripts/query_rdf.py)
-
-※ 公開URI（GitHub Pages）は公開設定後に匿名取得を確認します。
 
 ## データ仕様
 
